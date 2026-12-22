@@ -1,0 +1,214 @@
+  .app {
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+.bubble-nav {
+  display: flex;
+  gap: 1.1rem;
+  justify-content: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #1e293b;
+  flex-wrap: wrap;
+}
+
+/* Bubble Tab Hover Effect */
+.bubble-tab {
+  position: relative;
+  padding: 0.6rem 1.35rem;
+  border-radius: 50px;
+  border: 1px solid #334155;
+  background: rgba(30, 41, 59, 0.55);
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+.bubble-tab:hover {
+  transform: translateY(-6px) scale(1.08);
+  border-color: #2dd4bf;
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.12);
+  box-shadow: 0 10px 25px rgba(45, 212, 191, 0.25);
+  animation: bubbleFloat 1.8s ease-in-out infinite;
+}
+
+.bubble-tab.active {
+  border-color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.18);
+  color: #2dd4bf;
+  box-shadow: 0 0 18px rgba(45, 212, 191, 0.28);
+}
+
+@keyframes bubbleFloat {
+  0%, 100% {
+    transform: translateY(-6px) scale(1.08);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.1);
+  }
+}
+
+/* Main Content */
+.main-content {
+  padding: 2rem 1rem;
+}
+
+/* Hero Text Animations */
+.hero-section {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  animation: fadeSlideUp 0.8s ease-out forwards;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  color: #f8fafc;
+  animation: fadeSlideUp 0.7s ease-out forwards;
+}
+
+.gradient-name {
+  background: linear-gradient(90deg, #2dd4bf, #a78bfa, #38bdf8, #2dd4bf);
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientFlow 4s linear infinite;
+}
+
+.hero-subtitle {
+  color: #94a3b8;
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeSlideUp 0.9s ease-out 0.25s forwards;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 250% center;
+  }
+}
+/* ===== Home Terminal Card & Bubble Buttons ===== */
+.hero-terminal {
+  max-width: 650px;
+  margin: 2rem auto;
+  background: rgba(15, 17, 26, 0.9);
+  border: 1px solid #2dd4bf55;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(45, 212, 191, 0.12);
+  overflow: hidden;
+  font-family: "Courier New", Courier, monospace;
+  text-align: left;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.hero-terminal:hover {
+  transform: translateY(-6px) scale(1.02);
+  border-color: #2dd4bf;
+  box-shadow: 0 14px 40px rgba(45, 212, 191, 0.25);
+}
+
+.terminal-bar {
+  background: #1a1d2e;
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27c93f; }
+
+.terminal-title {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.terminal-body {
+  padding: 1.75rem;
+  color: #e2e8f0;
+  text-align: center;
+}
+
+.about-desc {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 1.8rem;
+}
+
+.cli-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.1rem;
+}
+
+.cli-btn {
+  padding: 0.65rem 1.5rem;
+  border: 1px solid #2dd4bf;
+  background: rgba(45, 212, 191, 0.08);
+  color: #2dd4bf;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.cli-btn:hover {
+  transform: translateY(-6px) scale(1.08);
+  background: rgba(45, 212, 191, 0.2);
+  color: #2dd4bf;
+  box-shadow: 0 10px 25px rgba(45, 212, 191, 0.35);
+  animation: bubbleFloat 1.8s ease-in-out infinite;
+}
+
+.cli-btn.linkedin {
+  border-color: #a78bfa;
+  background: rgba(167, 139, 250, 0.08);
+  color: #a78bfa;
+}
+
+.cli-btn.linkedin:hover {
+  background: rgba(167, 139, 250, 0.2);
+  color: #a78bfa;
+  box-shadow: 0 10px 25px rgba(167, 139, 250, 0.35);
+}
+

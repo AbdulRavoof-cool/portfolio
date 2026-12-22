@@ -1,0 +1,77 @@
+/* src/components/Projects.css */
+.projects-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.spotlight-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: rgba(30, 32, 48, 0.7);
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 1.75rem;
+  transition: all 0.25s ease;
+}
+
+.spotlight-card:hover {
+  border-color: #a78bfa;
+  transform: translateX(6px);
+  box-shadow: 0 8px 30px rgba(167, 139, 250, 0.15);
+}
+
+.project-num {
+  font-size: 2rem;
+  font-weight: 800;
+  color: rgba(45, 212, 191, 0.35);
+  font-family: monospace;
+}
+
+.project-content {
+  flex: 1;
+}
+
+.project-content h3 {
+  margin: 0 0 0.4rem;
+  color: #f8fafc;
+}
+
+.project-content p {
+  margin: 0 0 1rem;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+.tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.glow-tag {
+  font-size: 0.78rem;
+  color: #2dd4bf;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
+
+.arrow-link {
+  font-size: 1.8rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.spotlight-card:hover .arrow-link {
+  color: #2dd4bf;
+  transform: translate(3px, -3px);
+}
